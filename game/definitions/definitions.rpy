@@ -1481,3 +1481,5 @@ transform sprite_dim(amount=-0.3, t=0.5):
 
 transform sprite_bright(t=0.5):
     ease t matrixcolor BrightnessMatrix(0.0)
+
+    
